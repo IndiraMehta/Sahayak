@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langchain
+openai
+python-dotenv
+firebase-admin
+transformers
+torch      # CPU; if you have GPU, install appropriate torch build
+sentence-transformers
